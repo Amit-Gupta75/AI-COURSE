@@ -1,0 +1,4 @@
+day1/.venv/
+day1/.env
+__pycache__/
+*.pyc
